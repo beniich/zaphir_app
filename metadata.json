@@ -1,0 +1,6 @@
+{
+  "name": "Zafir Command",
+  "description": "Premium luxury hotel operations command center featuring VIP arrivals, dining dispatch, suite controllers, channel synchronizers, and the certified scholarly registry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
